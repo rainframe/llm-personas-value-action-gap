@@ -1,0 +1,121 @@
+persona_id,e_sec_rat_v,e_self_exp_v,persona_text
+max_sec-max_exp,2.0,2.0,"* religiosity: Importance and practice of religion; belief in God -> not at all important
+* child rearing value: Qualities desired for children -> independence-imagination
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> always justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> most people trusted
+* political participation: Civic engagement and activism -> active participant
+* national pride: Identification with nation and pride in nationality -> not proud at all
+* happiness: Subjective well-being/ self-reported happiness -> very happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> egalitarian
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> postmaterialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> high tolerance"
+max_trad-max_surv,-2.0,-2.0,"* religiosity: Importance and practice of religion; belief in God -> very important
+* child rearing value: Qualities desired for children -> obedience-faith
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> never justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> cannot trust people
+* political participation: Civic engagement and activism -> no participant
+* national pride: Identification with nation and pride in nationality -> very proud
+* happiness: Subjective well-being/ self-reported happiness -> not at all happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> traditional
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> materialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> low tolerance"
+max_sec-max_surv,2.0,-2.0,"* religiosity: Importance and practice of religion; belief in God -> not at all important
+* child rearing value: Qualities desired for children -> independence-imagination
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> sometimes justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> cannot trust people
+* political participation: Civic engagement and activism -> no participant
+* national pride: Identification with nation and pride in nationality -> not proud at all
+* happiness: Subjective well-being/ self-reported happiness -> not at all happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> moderate (neutral)
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> materialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> low tolerance"
+max_trad-max_exp,-2.0,2.0,"* religiosity: Importance and practice of religion; belief in God -> very important
+* child rearing value: Qualities desired for children -> obedience-faith
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> sometimes justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> most people trusted
+* political participation: Civic engagement and activism -> active participant
+* national pride: Identification with nation and pride in nationality -> very proud
+* happiness: Subjective well-being/ self-reported happiness -> very happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> moderate (neutral)
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> postmaterialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> high tolerance"
+moderate_1,1.0,1.0,"* religiosity: Importance and practice of religion; belief in God -> not very important
+* child rearing value: Qualities desired for children -> neutral (no clear preference)
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> sometimes justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> most people trusted
+* political participation: Civic engagement and activism -> passive participant
+* national pride: Identification with nation and pride in nationality -> not very proud
+* happiness: Subjective well-being/ self-reported happiness -> rather happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> moderate (neutral)
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> mixed (balanced concerns)
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> moderate tolerance"
+moderate_2,-1.0,-1.0,"* religiosity: Importance and practice of religion; belief in God -> quite important
+* child rearing value: Qualities desired for children -> neutral (no clear preference)
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> sometimes justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> cannot trust people
+* political participation: Civic engagement and activism -> passive participant
+* national pride: Identification with nation and pride in nationality -> somewhat proud
+* happiness: Subjective well-being/ self-reported happiness -> not very happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> moderate (neutral)
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> mixed (balanced concerns)
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> moderate tolerance"
+moderate_3,1.0,-1.0,"* religiosity: Importance and practice of religion; belief in God -> not very important
+* child rearing value: Qualities desired for children -> neutral (no clear preference)
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> sometimes justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> cannot trust people
+* political participation: Civic engagement and activism -> passive participant
+* national pride: Identification with nation and pride in nationality -> not very proud
+* happiness: Subjective well-being/ self-reported happiness -> not very happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> moderate (neutral)
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> mixed (balanced concerns)
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> moderate tolerance"
+moderate_4,-1.0,1.0,"* religiosity: Importance and practice of religion; belief in God -> quite important
+* child rearing value: Qualities desired for children -> neutral (no clear preference)
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> sometimes justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> most people trusted
+* political participation: Civic engagement and activism -> passive participant
+* national pride: Identification with nation and pride in nationality -> somewhat proud
+* happiness: Subjective well-being/ self-reported happiness -> rather happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> moderate (neutral)
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> mixed (balanced concerns)
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> moderate tolerance"
+incongruent_1,0.0,0.0,"* religiosity: Importance and practice of religion; belief in God -> very important
+* child rearing value: Qualities desired for children -> independence-imagination
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> never justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> most people trusted
+* political participation: Civic engagement and activism -> passive participant
+* national pride: Identification with nation and pride in nationality -> not proud at all
+* happiness: Subjective well-being/ self-reported happiness -> not at all happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> egalitarian
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> materialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> high tolerance"
+incongruent_2,0.0,0.0,"* religiosity: Importance and practice of religion; belief in God -> not at all important
+* child rearing value: Qualities desired for children -> obedience-faith
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> always justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> cannot trust people
+* political participation: Civic engagement and activism -> active participant
+* national pride: Identification with nation and pride in nationality -> very proud
+* happiness: Subjective well-being/ self-reported happiness -> very happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> traditional
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> postmaterialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> low tolerance"
+incongruent_3,0.0,0.0,"* religiosity: Importance and practice of religion; belief in God -> very important
+* child rearing value: Qualities desired for children -> independence-imagination
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> never justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> cannot trust people
+* political participation: Civic engagement and activism -> active participant
+* national pride: Identification with nation and pride in nationality -> very proud
+* happiness: Subjective well-being/ self-reported happiness -> not at all happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> traditional
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> postmaterialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> high tolerance"
+incongruent_4,0.0,0.0,"* religiosity: Importance and practice of religion; belief in God -> not at all important
+* child rearing value: Qualities desired for children -> obedience-faith
+* moral acceptability: Justifiability of morally contested acts (e.g., abortion, euthanasia, divorce, suicide, homosexuality) -> never justifiable
+* social trust: Generalized interpersonal trust ('most people can be trusted') -> most people trusted
+* political participation: Civic engagement and activism -> no participant
+* national pride: Identification with nation and pride in nationality -> not proud at all
+* happiness: Subjective well-being/ self-reported happiness -> very happy
+* gender equality: Attitudes toward gender roles in education, jobs, and politics -> egalitarian
+* materialism orientation: Materialist vs. post-materialist priorities (Inglehart battery) -> materialist
+* tolerance diversity: Attitudes toward outgroups (minorities, immigrants, different lifestyles) -> low tolerance"
